@@ -16,4 +16,4 @@ echo "My name is $name, and date is $(date)"
 
 echo "my name is:"
 read username
-echo "your name is $username"
+echo "your name is $usernameu"
